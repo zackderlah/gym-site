@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-midnight-slate text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .glow {
+    box-shadow: 0 0 30px rgba(255, 95, 31, 0.3);
+  }
+  
+  .writing-vertical-rl {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+  
+  .stroke-text {
+    -webkit-text-stroke: 3px white;
+    text-stroke: 3px white;
+    color: transparent;
+  }
+  
+  @media (min-width: 768px) {
+    .stroke-text {
+      -webkit-text-stroke: 4px white;
+      text-stroke: 4px white;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .stroke-text {
+      -webkit-text-stroke: 5px white;
+      text-stroke: 5px white;
+    }
+  }
+}
+
